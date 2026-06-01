@@ -37,8 +37,8 @@ export default function AboutSection() {
   ];
 
   const stats = [
-    { value: '5', label: t.about.buildingsLabel },
-    { value: '15', label: t.about.unitsLabel },
+    { value: '3', label: t.about.buildingsLabel },
+    { value: '18', label: t.about.unitsLabel },
     { value: '3', label: t.about.floorsLabel },
   ];
 

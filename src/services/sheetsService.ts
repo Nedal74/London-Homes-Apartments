@@ -1,7 +1,7 @@
 import type { Unit } from "../types";
 
 const API_URL =
-  "https://script.google.com/macros/s/AKfycbxWbv7qZhcTiVgoAeaRTWlNUOYBF3j0ISwlJlS5Xz_xIOZ-XZvluJn9VvdM5EXyZXFLzA/exec";
+  "https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQFdJqIyzSIJdVSfUxRHVztinBnAewGFJYwQUQzfPTsDy-ZUwngV6KawBZQS0qpnXkmJ_wMh0to-76WlLv1dA3SSOOCI2zP2tfNrOLzxyTv_gQ5VkXSAsEVCJoguEHN0hBMPNomz-VTxgY77vDGo3i-1DjtG6Hh0fryl9BM2uqKXRac4Sk4nDoTp8Ce_aDJ7hSJWYBO5Ads4w58JNihnCHCPniAGjuYlyy6uqWdA9nriIJdEUwTGPnN2JDlMzh0FMPiEUUU_gPlu6D-bsPKeYtEj_zxQQ&lib=MigHjr9B_iv7MJIaa2QoywUMGXjZ7dl0W";
 
 function parseStatus(status: string) {
   if (!status) return "available";

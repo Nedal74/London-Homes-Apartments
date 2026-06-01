@@ -77,7 +77,7 @@ export default function ProjectSlider() {
         </h2>
 
         <p className="text-amber-400/70 text-lg">
-          اكتشف تفاصيل لندن هومز 2
+          اكتشف تفاصيل لندن هومز 
         </p>
       </div>
 

@@ -5,48 +5,44 @@ import { cn } from '../lib/utils';
 import { fadeUp, staggerContainer } from '../lib/animations';
 import type { Building } from '../types';
 
-const BUILDINGS: Building[] = ['A', 'B', 'C', 'D', 'E'];
+const BUILDINGS: Building[] = ['A', 'B', 'C'];
 
-const buildingInfo: Record<Building, { nameAr: string; nameEn: string; floors: number; units: string; desc: string; descEn: string }> = {
+const buildingInfo: Record<
+  Building,
+  {
+    nameAr: string;
+    nameEn: string;
+    floors: number;
+    units: string;
+    desc: string;
+    descEn: string;
+  }
+> = {
   A: {
-    nameAr: 'المبنى أ',
+    nameAr: 'المبنى A',
     nameEn: 'Building A',
     floors: 3,
-    units: '+250',
-    desc: 'المبنى الرئيسي بإطلالة على الحديقة المركزية',
-    descEn: 'Main building with central garden view',
+    units: '+150',
+    desc: 'شقق فاخرة بمساحات واسعة وتصاميم عملية تلبي احتياجات الأسرة العصرية',
+    descEn: 'Luxury apartments with spacious layouts and modern family living',
   },
+
   B: {
-    nameAr: 'المبنى ب',
+    nameAr: 'المبنى B',
     nameEn: 'Building B',
     floors: 3,
-    units: '+250',
-    desc: 'وحدات فاخرة مع شرفات واسعة',
-    descEn: 'Luxury units with spacious balconies',
+    units: '+150',
+    desc: 'وحدات متنوعة مع خيارات مميزة تشمل البلكونات والأسطح الخاصة',
+    descEn: 'Premium units with balconies and private rooftop options',
   },
+
   C: {
-    nameAr: 'المبنى ج',
+    nameAr: 'المبنى C',
     nameEn: 'Building C',
     floors: 3,
-    units: '+250',
-    desc: 'موقع مميز بإطلالة بانورامية',
-    descEn: 'Premium location with panoramic views',
-  },
-  D: {
-    nameAr: 'المبنى د',
-    nameEn: 'Building D',
-    floors: 3,
-    units: '+250',
-    desc: 'قريب من المرافق والمداخل الرئيسية',
-    descEn: 'Close to amenities and main entrances',
-  },
-  E: {
-    nameAr: 'المبنى هـ',
-    nameEn: 'Building E',
-    floors: 3,
-    units: '+250',
-    desc: 'الموقع الأهدأ في المجمع السكني',
-    descEn: 'The quietest location in the complex',
+    units: '+150',
+    desc: 'مساحات أكبر وخيارات متعددة تمنحك تجربة سكنية أكثر راحة وتميزاً',
+    descEn: 'Larger spaces and flexible layouts for a premium lifestyle',
   },
 };
 
@@ -134,7 +130,7 @@ export default function BuildingsExplorer({ selectedBuilding, onBuildingSelect }
           {/* Building Info Cards */}
           <motion.div
             variants={staggerContainer}
-            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"
+            className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto"
           >
             {BUILDINGS.map((b) => {
               const info = buildingInfo[b];

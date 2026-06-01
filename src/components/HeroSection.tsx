@@ -75,11 +75,11 @@ export default function HeroSection() {
   <>
     <div className="flex flex-col items-center">
       <h1 className="font-cairo text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-tight whitespace-nowrap">
-        لندن هومز 2
+       شقق لندن هومز
       </h1>
 
       <p className="font-playfair text-lg sm:text-2xl text-gold italic mt-3 tracking-[6px]">
-        London Homes 2
+        London Homes 
       </p>
     </div>
   </>
@@ -87,11 +87,11 @@ export default function HeroSection() {
   <>
     <div className="flex flex-col items-center">
       <h1 className="font-playfair text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-tight whitespace-nowrap">
-        London Homes 2
+        London Homes 
       </h1>
 
       <p className="font-cairo text-lg sm:text-2xl text-gold mt-3 tracking-[4px]">
-        لندن هومز 2
+       شقق لندن هومز 
       </p>
     </div>
   </>
@@ -170,8 +170,8 @@ export default function HeroSection() {
   className="mt-16 flex flex-wrap justify-center gap-6 sm:gap-12"
 >
   {[
-    { label: isRTL ? 'مبان' : 'Buildings', value: '5' },
-    { label: isRTL ? 'وحدة سكنية' : 'Units', value: '15' },
+    { label: isRTL ? 'مبان' : 'Buildings', value: '3' },
+    { label: isRTL ? 'وحدة سكنية' : 'Units', value: '18' },
     { label: isRTL ? 'طوابق' : 'Floors', value: '3' },
     { label: isRTL ? 'غرف' : 'Bedrooms', value: '3' },
   ].map((stat) => (
